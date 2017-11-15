@@ -1,9 +1,11 @@
-Collection	ChromeDump.py	https://github.com/xorrior/RandomPS-Scripts/blob/master/Get-ChromeDump.ps1
-Collection	ChromeDump.py	http://www.xorrior.com
-		
-Collection	FoxDump.py	This script will utilize the api functions within the nss3.dll to decrypt saved passwords and output them to the pipeline. This will only be successfull if the master password has not been set. The results will include the username, password, and form submit url. This script should work with Firefox version 32 and above. Earlier versions utilized a different storage method for passwords.
-Collection	FoxDump.py	https://github.com/xorrior/RandomPS-Scripts/blob/master/Get-FoxDump.ps1
-Collection	FoxDump.py	http://xakfor.net/threads/c-firefox-36-password-cookie-recovery.12192/
+Collection; ChromeDump.py; https://github.com/xorrior/RandomPS-Scripts/blob/master/Get-ChromeDump.ps1
+
+Collection; ChromeDump.py; http://www.xorrior.com
+
+Collection; FoxDump.py; This script will utilize the api functions within the nss3.dll to decrypt saved passwords and output them to the pipeline. This will only be successfull if the master password has not been set. The results will include the username, password, and form submit url. This script should work with Firefox version 32 and above. Earlier versions utilized a different storage method for passwords.
+
+Collection; FoxDump.py; https://github.com/xorrior/RandomPS-Scripts/blob/master/Get-FoxDump.ps1
+Collection; FoxDump.py; http://xakfor.net/threads/c-firefox-36-password-cookie-recovery.12192/
 		
 Collection	USBKeylogger.py	https://github.com/CyberPoint/Ruxcon2016ETW/tree/master/KeyloggerPOC
 Collection	USBKeylogger.py	https://github.com/CyberPoint/ETWKeyLogger_PSE
